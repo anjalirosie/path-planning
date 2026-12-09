@@ -1,6 +1,8 @@
 # path-planning
 
-A* and RRT* path planners for a 2D grid map, plus a C++ version of A* to see how much faster it is than Python.
+Basically Google Maps for a robot. You give it a map with walls and a goal, and it finds a short path that doesn't hit anything.
+
+**Technical side:** A* and RRT* path planners for a 2D grid map, plus a C++ version of A* to see how much faster it is than Python.
 
 ![A*](media/astar.gif) ![RRT*](media/rrt_star.gif)
 
